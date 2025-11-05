@@ -1,0 +1,25 @@
+# requirements.txt
+# Core LLM/LangChain
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langchain-neo4j
+langgraph
+openai # To interface with LM Studio (for chat AND embeddings)
+
+# Datastores
+chromadb # Vector DB
+neo4j # Graph DB driver
+
+# Ingestion & Parsing
+ebooklib # EPUB parsing
+PyMuPDF # PDF parsing
+
+# NLP & ML
+gliner # Entity Extraction
+semchunk # Semantic Chunking
+nltk # For sentiment analysis
+scikit-learn # For K-Means clustering
+pydantic # For output parsing and state
+tiktoken # For token counting
